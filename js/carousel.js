@@ -50,7 +50,7 @@ class Carousel {
         carouselElement.style.backgroundSize = "cover";
         carouselElement.style.transition = "background-imagem 0.5s ease-in-out"
 
-        titleElement.innerHTML = '<a href= "${item-uri}"> $'
+        titleElement.innerHTML = '<a href= "${item.uri}"> ${item.title} </a>';
 
 
         
